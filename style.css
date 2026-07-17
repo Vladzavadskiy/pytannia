@@ -1,0 +1,36 @@
+.btn-3d{
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 6px 0px #2980b9;
+    transition: all 0.1s ease;
+    position: relative;
+    top: 0;
+}
+  
+.btn-3d:hover{
+    box-shadow: 0px 2px 0px #2980b9;
+    transform: translateY(4px);
+}
+
+.btn-run {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0px 6px 0px #c0392b;
+    position: absolute; 
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    transition: top 0.2s ease, left 0.2s ease;
+  }
